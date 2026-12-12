@@ -1,0 +1,1 @@
+CC=qcc\nCFLAGS=-Vgcc_ntoaarch64le -Wall -O2\nall: sensor-hub\nsensor-hub: main.c\n\t$(CC) $(CFLAGS) -o $@ main.c\n

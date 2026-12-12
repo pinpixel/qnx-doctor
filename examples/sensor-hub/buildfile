@@ -1,0 +1,1 @@
+[virtual=aarch64le,elf +compress] boot = {\n startup-qemu-virt\n PATH=/proc/boot:/bin LD_LIBRARY_PATH=/proc/boot:/lib procnto-smp-instr\n}\n[type=link] /bin/sh=/proc/boot/sh\n
